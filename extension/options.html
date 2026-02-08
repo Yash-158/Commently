@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Commently Settings</title>
     <style>
@@ -10,20 +11,24 @@
             margin: 0 auto;
             color: #333;
         }
+
         h1 {
             border-bottom: 1px solid #eee;
             padding-bottom: 10px;
             font-size: 24px;
             color: #0a66c2;
         }
+
         .form-group {
             margin-bottom: 20px;
         }
+
         label {
             display: block;
             margin-bottom: 8px;
             font-weight: 600;
         }
+
         input[type="text"] {
             width: 100%;
             padding: 10px;
@@ -32,11 +37,13 @@
             font-size: 14px;
             box-sizing: border-box;
         }
+
         .help-text {
             font-size: 12px;
             color: #666;
             margin-top: 5px;
         }
+
         button {
             background-color: #0a66c2;
             color: white;
@@ -47,35 +54,42 @@
             font-size: 14px;
             font-weight: 600;
         }
+
         button:hover {
             background-color: #004182;
         }
+
         #status {
             margin-top: 10px;
             font-size: 14px;
             opacity: 0;
             transition: opacity 0.3s ease;
         }
+
         .success {
             color: #22c55e;
         }
+
         .error {
             color: #dc2626;
         }
     </style>
 </head>
+
 <body>
     <h1>Commently Settings</h1>
-    
+
     <div class="form-group">
         <label for="webhookUrl">n8n Webhook URL</label>
         <input type="text" id="webhookUrl" placeholder="https://your-n8n-instance.com/webhook/..." />
         <div class="help-text">Enter the Production Webhook URL from your n8n workflow.</div>
     </div>
-    
+
     <button id="save">Save Settings</button>
     <div id="status"></div>
 
+    <script src="env.js"></script>
     <script src="options.js"></script>
 </body>
+
 </html>

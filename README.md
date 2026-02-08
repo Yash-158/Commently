@@ -60,11 +60,12 @@ This project uses a hybrid architecture combining a client-side browser extensio
 
 ### 1. The Chrome Extension
 1.  Clone this repository.
-2.  Open Chrome and navigate to `chrome://extensions/`.
-3.  Toggle **Developer mode** (top right).
-4.  Click **Load unpacked** and select the folder `extension`.
-5.  **Important:** Click the extension icon (or check the Details > Extension Options) to open the **Settings** page.
-6.  Enter your n8n Webhook URL and save.
+2.  **Important:** Copy `extension/env.example.js` to `extension/env.js`.
+3.  Open `extension/env.js` and paste your n8n Production Webhook URL.
+4.  Open Chrome and navigate to `chrome://extensions/`.
+5.  Toggle **Developer mode** (top right).
+6.  Click **Load unpacked** and select the folder `extension`.
+
 
 ### 2. The Backend (n8n)
 1.  Import the workflow file `workflow/AWS n8n comment automation.json` into your n8n instance.

@@ -123,7 +123,7 @@ const API_CONFIG = {
      * API endpoint for generating comments
      * Now loaded from storage.sync
      */
-    URL: null, // Will be loaded from storage
+    URL: '', // Will be loaded from storage
 
     /**
      * Maximum number of retries for API calls
@@ -136,20 +136,26 @@ const API_CONFIG = {
     TIMEOUT_MS: 10000
 };
 
+const DEFAULT_WEBHOOK_URL = window.ENV?.WEBHOOK_URL || '';
+
 /**
  * Load configuration from storage
  */
 async function loadConfig() {
     try {
-        const items = await chrome.storage.sync.get({ webhookUrl: '' });
+        const items = await chrome.storage.sync.get({ webhookUrl: DEFAULT_WEBHOOK_URL });
         if (items.webhookUrl) {
             API_CONFIG.URL = items.webhookUrl;
-            debug.log('Loaded API URL from settings');
+            debug.log('Loaded API URL from settings', API_CONFIG.URL);
         } else {
-            debug.error('API URL not configured in settings');
+            // Unlikely to reach here with default set, but safe fallback
+            API_CONFIG.URL = DEFAULT_WEBHOOK_URL;
+            debug.log('Using default API URL', API_CONFIG.URL);
         }
     } catch (e) {
         debug.error('Error loading config', e);
+        // Fallback on error
+        API_CONFIG.URL = DEFAULT_WEBHOOK_URL;
     }
 }
 
