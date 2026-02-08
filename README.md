@@ -16,12 +16,12 @@ Unlike generic comment generators, Commently utilizes a **stateful memory backen
 
 | **Seamless Integration** | **Smart Generation UI** |
 |:---:|:---:|
-| *[Insert Image: Screenshot of the LinkedIn feed showing the "Commently" logo button appearing next to the standard Like/Comment buttons]* | *[Insert Image: The UI popup showing the generated comment, the "Tone" dropdown, and the "Hint" input field]* |
+| <img src="Demo Images\feed.png" width="400" alt="Seamless Integration"> | <img src="Demo Images\Extension.png" width="400" alt="Smart Generation UI"> |
 | **"Commently" button injected natively into posts** | **Context-aware generation with tone control** |
 
 | **n8n Backend Workflow** | **Result in Action** |
 |:---:|:---:|
-| *[Insert Image: Screenshot of your n8n canvas showing the Webhook -> AI Agent -> Memory -> Output Parser flow]* | *[Insert Image: A screenshot of a successfully posted comment on LinkedIn]* |
+| <img src="Demo Images\workflow.png" width="400" alt="n8n Backend Workflow"> | <img src="Demo Images\generated image.png" width="400" alt="Result in Action"> |
 | **Agentic Workflow with Memory Buffer** | **Human-like engagement** |
 
 ---
